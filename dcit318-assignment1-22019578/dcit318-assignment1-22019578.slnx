@@ -4,4 +4,5 @@
   </Folder>
   <Project Path="GradeCalculator/GradeCalculator.csproj" />
   <Project Path="TicketPriceCalculator/TicketPriceCalculator.csproj" />
+  <Project Path="TriangleTypeIdentifier/TriangleTypeIdentifier.csproj" />
 </Solution>
